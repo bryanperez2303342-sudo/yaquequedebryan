@@ -1,0 +1,27 @@
+.Principal{
+    width: 1400px;
+   
+    display: flex;
+    flex-wrap: wrap-reverse;
+} 
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    gap: 10px;
+    box-shadow: 0px 2px  2px 2px ;
+   
+    border-radius: 7px;
+}
+li{
+    padding: 10px 20px;
+cursor: pointer;
+
+}
